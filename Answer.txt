@@ -1,0 +1,84 @@
+=== BẢN ĐỒ ĐIỀU PHỐI GIAO THÔNG TOÀN DIỆN — KHU VỰC CẦU GIẤY, HÀ NỘI ===
+XUẤT PHÁT              | ĐÍCH ĐẾN               | LỘ TRÌNH TỐI ƯU                                                        |   ĐỘ TẮC | TÌNH TRẠNG
+-------------------------------------------------------------------------------------------------------------------------------------------------
+Trần Duy Hưng          | Nguyễn Chí Thanh       | Trần Duy Hưng → Nguyễn Chí Thanh                                       |    20.00 | Thông thoáng
+Trần Duy Hưng          | Đường Láng             | Trần Duy Hưng → Nguyễn Chí Thanh → Đường Láng                          |    40.26 | Vừa phải
+Trần Duy Hưng          | Lê Văn Lương           | Trần Duy Hưng → Khuất Duy Tiến → Lê Văn Lương                          |    54.25 | Đông
+Trần Duy Hưng          | Khuất Duy Tiến         | Trần Duy Hưng → Khuất Duy Tiến                                         |    23.56 | Thông thoáng
+Trần Duy Hưng          | Phạm Hùng              | Trần Duy Hưng → Phạm Hùng                                              |    10.45 | Thông thoáng
+Trần Duy Hưng          | Cầu Giấy               | Trần Duy Hưng → Phạm Hùng → Xuân Thủy → Cầu Giấy                       |    36.86 | Vừa phải
+Trần Duy Hưng          | Xuân Thủy              | Trần Duy Hưng → Phạm Hùng → Xuân Thủy                                  |    24.40 | Thông thoáng
+Trần Duy Hưng          | Hoàng Quốc Việt        | Trần Duy Hưng → Phạm Hùng → Xuân Thủy → Hoàng Quốc Việt                |    43.98 | Vừa phải
+-------------------------------------------------------------------------------------------------------------------------------------------------
+Nguyễn Chí Thanh       | Trần Duy Hưng          | Nguyễn Chí Thanh → Trần Duy Hưng                                       |    20.00 | Thông thoáng
+Nguyễn Chí Thanh       | Đường Láng             | Nguyễn Chí Thanh → Đường Láng                                          |    20.26 | Thông thoáng
+Nguyễn Chí Thanh       | Lê Văn Lương           | Nguyễn Chí Thanh → Đường Láng → Lê Văn Lương                           |    37.82 | Vừa phải
+Nguyễn Chí Thanh       | Khuất Duy Tiến         | Nguyễn Chí Thanh → Trần Duy Hưng → Khuất Duy Tiến                      |    43.56 | Vừa phải
+Nguyễn Chí Thanh       | Phạm Hùng              | Nguyễn Chí Thanh → Trần Duy Hưng → Phạm Hùng                           |    30.45 | Vừa phải
+Nguyễn Chí Thanh       | Cầu Giấy               | Nguyễn Chí Thanh → Cầu Giấy                                            |    18.78 | Thông thoáng
+Nguyễn Chí Thanh       | Xuân Thủy              | Nguyễn Chí Thanh → Cầu Giấy → Xuân Thủy                                |    31.24 | Vừa phải
+Nguyễn Chí Thanh       | Hoàng Quốc Việt        | Nguyễn Chí Thanh → Cầu Giấy → Hoàng Quốc Việt                          |    33.63 | Vừa phải
+-------------------------------------------------------------------------------------------------------------------------------------------------
+Đường Láng             | Trần Duy Hưng          | Đường Láng → Nguyễn Chí Thanh → Trần Duy Hưng                          |    40.26 | Vừa phải
+Đường Láng             | Nguyễn Chí Thanh       | Đường Láng → Nguyễn Chí Thanh                                          |    20.26 | Thông thoáng
+Đường Láng             | Lê Văn Lương           | Đường Láng → Lê Văn Lương                                              |    17.56 | Thông thoáng
+Đường Láng             | Khuất Duy Tiến         | Đường Láng → Lê Văn Lương → Khuất Duy Tiến                             |    48.25 | Đông
+Đường Láng             | Phạm Hùng              | Đường Láng → Nguyễn Chí Thanh → Trần Duy Hưng → Phạm Hùng              |    50.71 | Đông
+Đường Láng             | Cầu Giấy               | Đường Láng → Nguyễn Chí Thanh → Cầu Giấy                               |    39.04 | Vừa phải
+Đường Láng             | Xuân Thủy              | Đường Láng → Nguyễn Chí Thanh → Cầu Giấy → Xuân Thủy                   |    51.50 | Đông
+Đường Láng             | Hoàng Quốc Việt        | Đường Láng → Nguyễn Chí Thanh → Cầu Giấy → Hoàng Quốc Việt             |    53.89 | Đông
+-------------------------------------------------------------------------------------------------------------------------------------------------
+Lê Văn Lương           | Trần Duy Hưng          | Lê Văn Lương → Khuất Duy Tiến → Trần Duy Hưng                          |    54.25 | Đông
+Lê Văn Lương           | Nguyễn Chí Thanh       | Lê Văn Lương → Đường Láng → Nguyễn Chí Thanh                           |    37.82 | Vừa phải
+Lê Văn Lương           | Đường Láng             | Lê Văn Lương → Đường Láng                                              |    17.56 | Thông thoáng
+Lê Văn Lương           | Khuất Duy Tiến         | Lê Văn Lương → Khuất Duy Tiến                                          |    30.69 | Vừa phải
+Lê Văn Lương           | Phạm Hùng              | Lê Văn Lương → Khuất Duy Tiến → Phạm Hùng                              |    54.51 | Đông
+Lê Văn Lương           | Cầu Giấy               | Lê Văn Lương → Đường Láng → Nguyễn Chí Thanh → Cầu Giấy                |    56.60 | Đông
+Lê Văn Lương           | Xuân Thủy              | Lê Văn Lương → Khuất Duy Tiến → Phạm Hùng → Xuân Thủy                  |    68.46 | Tắc nặng
+Lê Văn Lương           | Hoàng Quốc Việt        | Lê Văn Lương → Đường Láng → Nguyễn Chí Thanh → Cầu Giấy → Hoàng Quốc Việt |    71.45 | Tắc nặng
+-------------------------------------------------------------------------------------------------------------------------------------------------
+Khuất Duy Tiến         | Trần Duy Hưng          | Khuất Duy Tiến → Trần Duy Hưng                                         |    23.56 | Thông thoáng
+Khuất Duy Tiến         | Nguyễn Chí Thanh       | Khuất Duy Tiến → Trần Duy Hưng → Nguyễn Chí Thanh                      |    43.56 | Vừa phải
+Khuất Duy Tiến         | Đường Láng             | Khuất Duy Tiến → Lê Văn Lương → Đường Láng                             |    48.25 | Đông
+Khuất Duy Tiến         | Lê Văn Lương           | Khuất Duy Tiến → Lê Văn Lương                                          |    30.69 | Vừa phải
+Khuất Duy Tiến         | Phạm Hùng              | Khuất Duy Tiến → Phạm Hùng                                             |    23.82 | Thông thoáng
+Khuất Duy Tiến         | Cầu Giấy               | Khuất Duy Tiến → Phạm Hùng → Xuân Thủy → Cầu Giấy                      |    50.23 | Đông
+Khuất Duy Tiến         | Xuân Thủy              | Khuất Duy Tiến → Phạm Hùng → Xuân Thủy                                 |    37.77 | Vừa phải
+Khuất Duy Tiến         | Hoàng Quốc Việt        | Khuất Duy Tiến → Phạm Hùng → Xuân Thủy → Hoàng Quốc Việt               |    57.35 | Đông
+-------------------------------------------------------------------------------------------------------------------------------------------------
+Phạm Hùng              | Trần Duy Hưng          | Phạm Hùng → Trần Duy Hưng                                              |    10.45 | Thông thoáng
+Phạm Hùng              | Nguyễn Chí Thanh       | Phạm Hùng → Trần Duy Hưng → Nguyễn Chí Thanh                           |    30.45 | Vừa phải
+Phạm Hùng              | Đường Láng             | Phạm Hùng → Trần Duy Hưng → Nguyễn Chí Thanh → Đường Láng              |    50.71 | Đông
+Phạm Hùng              | Lê Văn Lương           | Phạm Hùng → Khuất Duy Tiến → Lê Văn Lương                              |    54.51 | Đông
+Phạm Hùng              | Khuất Duy Tiến         | Phạm Hùng → Khuất Duy Tiến                                             |    23.82 | Thông thoáng
+Phạm Hùng              | Cầu Giấy               | Phạm Hùng → Xuân Thủy → Cầu Giấy                                       |    26.41 | Vừa phải
+Phạm Hùng              | Xuân Thủy              | Phạm Hùng → Xuân Thủy                                                  |    13.95 | Thông thoáng
+Phạm Hùng              | Hoàng Quốc Việt        | Phạm Hùng → Xuân Thủy → Hoàng Quốc Việt                                |    33.53 | Vừa phải
+-------------------------------------------------------------------------------------------------------------------------------------------------
+Cầu Giấy               | Trần Duy Hưng          | Cầu Giấy → Xuân Thủy → Phạm Hùng → Trần Duy Hưng                       |    36.86 | Vừa phải
+Cầu Giấy               | Nguyễn Chí Thanh       | Cầu Giấy → Nguyễn Chí Thanh                                            |    18.78 | Thông thoáng
+Cầu Giấy               | Đường Láng             | Cầu Giấy → Nguyễn Chí Thanh → Đường Láng                               |    39.04 | Vừa phải
+Cầu Giấy               | Lê Văn Lương           | Cầu Giấy → Nguyễn Chí Thanh → Đường Láng → Lê Văn Lương                |    56.60 | Đông
+Cầu Giấy               | Khuất Duy Tiến         | Cầu Giấy → Xuân Thủy → Phạm Hùng → Khuất Duy Tiến                      |    50.23 | Đông
+Cầu Giấy               | Phạm Hùng              | Cầu Giấy → Xuân Thủy → Phạm Hùng                                       |    26.41 | Vừa phải
+Cầu Giấy               | Xuân Thủy              | Cầu Giấy → Xuân Thủy                                                   |    12.46 | Thông thoáng
+Cầu Giấy               | Hoàng Quốc Việt        | Cầu Giấy → Hoàng Quốc Việt                                             |    14.85 | Thông thoáng
+-------------------------------------------------------------------------------------------------------------------------------------------------
+Xuân Thủy              | Trần Duy Hưng          | Xuân Thủy → Phạm Hùng → Trần Duy Hưng                                  |    24.40 | Thông thoáng
+Xuân Thủy              | Nguyễn Chí Thanh       | Xuân Thủy → Cầu Giấy → Nguyễn Chí Thanh                                |    31.24 | Vừa phải
+Xuân Thủy              | Đường Láng             | Xuân Thủy → Cầu Giấy → Nguyễn Chí Thanh → Đường Láng                   |    51.50 | Đông
+Xuân Thủy              | Lê Văn Lương           | Xuân Thủy → Phạm Hùng → Khuất Duy Tiến → Lê Văn Lương                  |    68.46 | Tắc nặng
+Xuân Thủy              | Khuất Duy Tiến         | Xuân Thủy → Phạm Hùng → Khuất Duy Tiến                                 |    37.77 | Vừa phải
+Xuân Thủy              | Phạm Hùng              | Xuân Thủy → Phạm Hùng                                                  |    13.95 | Thông thoáng
+Xuân Thủy              | Cầu Giấy               | Xuân Thủy → Cầu Giấy                                                   |    12.46 | Thông thoáng
+Xuân Thủy              | Hoàng Quốc Việt        | Xuân Thủy → Hoàng Quốc Việt                                            |    19.58 | Thông thoáng
+-------------------------------------------------------------------------------------------------------------------------------------------------
+Hoàng Quốc Việt        | Trần Duy Hưng          | Hoàng Quốc Việt → Xuân Thủy → Phạm Hùng → Trần Duy Hưng                |    43.98 | Vừa phải
+Hoàng Quốc Việt        | Nguyễn Chí Thanh       | Hoàng Quốc Việt → Cầu Giấy → Nguyễn Chí Thanh                          |    33.63 | Vừa phải
+Hoàng Quốc Việt        | Đường Láng             | Hoàng Quốc Việt → Cầu Giấy → Nguyễn Chí Thanh → Đường Láng             |    53.89 | Đông
+Hoàng Quốc Việt        | Lê Văn Lương           | Hoàng Quốc Việt → Cầu Giấy → Nguyễn Chí Thanh → Đường Láng → Lê Văn Lương |    71.45 | Tắc nặng
+Hoàng Quốc Việt        | Khuất Duy Tiến         | Hoàng Quốc Việt → Xuân Thủy → Phạm Hùng → Khuất Duy Tiến               |    57.35 | Đông
+Hoàng Quốc Việt        | Phạm Hùng              | Hoàng Quốc Việt → Xuân Thủy → Phạm Hùng                                |    33.53 | Vừa phải
+Hoàng Quốc Việt        | Cầu Giấy               | Hoàng Quốc Việt → Cầu Giấy                                             |    14.85 | Thông thoáng
+Hoàng Quốc Việt        | Xuân Thủy              | Hoàng Quốc Việt → Xuân Thủy                                            |    19.58 | Thông thoáng
+-------------------------------------------------------------------------------------------------------------------------------------------------

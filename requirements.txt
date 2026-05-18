@@ -1,0 +1,7 @@
+flask>=3.0
+flask-cors>=4.0
+groq>=0.11
+networkx>=3.0
+# Tuỳ chọn (chỉ cần cho FromCamera.py / SingleCam.py):
+# ultralytics>=8.0
+# opencv-python>=4.8

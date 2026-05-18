@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TRAFFIC CONTROL // Cầu Giấy Hà Nội</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css?v=3" />
+</head>
+<body>
+  <div class="grain"></div>
+
+  <!-- ============== HEADER ============== -->
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-mark">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+          <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/>
+          <path d="M12 2v20M2 12h20" stroke="currentColor" stroke-width="1.5"/>
+          <circle cx="12" cy="12" r="3" fill="currentColor"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <div class="brand-title">TRAFFIC<span class="dot">.</span>CONTROL</div>
+        <div class="brand-sub">Hệ thống điều phối giao thông AI · Cầu Giấy, Hà Nội</div>
+      </div>
+    </div>
+
+    <div class="status-cluster">
+      <div class="status-pill" id="health-pill">
+        <span class="pulse"></span>
+        <span id="health-text">Đang kết nối…</span>
+      </div>
+      <div class="clock" id="clock">--:--:--</div>
+    </div>
+  </header>
+
+  <!-- ============== OFFLINE BANNER ============== -->
+  <div id="offline-banner" class="offline-banner" style="display:none">
+    <div class="ob-icon">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+        <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.7"/>
+        <path d="M12 7v5M12 16h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </svg>
+    </div>
+    <div class="ob-text">
+      <div class="ob-title">Chế độ xem bản đồ (Backend AI chưa kết nối)</div>
+      <div class="ob-hint" id="offline-hint-extra">
+        Bản đồ mạng lưới và dữ liệu lộ trình đã được tải.
+        Tính năng chat AI cần backend Flask đang chạy.
+      </div>
+    </div>
+  </div>
+
+  <!-- ============== MAIN LAYOUT ============== -->
+  <main class="layout">
+
+    <!-- LEFT: NETWORK MAP -->
+    <section class="panel panel-map">
+      <div class="panel-head">
+        <h2>MẠNG LƯỚI <span class="muted">/ network</span></h2>
+        <div class="legend">
+          <span class="lg lg-low"></span><span>Thông thoáng</span>
+          <span class="lg lg-mid"></span><span>Vừa</span>
+          <span class="lg lg-high"></span><span>Tắc</span>
+        </div>
+      </div>
+      <div class="map-stage">
+        <svg id="net-svg" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid meet"></svg>
+      </div>
+      <div class="metrics-row" id="metrics-row"></div>
+    </section>
+
+    <!-- RIGHT COLUMN -->
+    <aside class="right-col">
+
+      <section class="panel panel-chat">
+        <div class="panel-head">
+          <h2>TRỢ LÝ <span class="muted">/ assistant</span></h2>
+          <div class="chip">LLAMA 3.1</div>
+        </div>
+
+        <div id="chat-window" class="chat-window">
+          <div class="msg msg-bot">
+            <div class="msg-meta">SYS · 00:00</div>
+            <div class="msg-body">Xin chào. Mình là trợ lý điều phối. Bạn muốn đi từ tuyến nào đến tuyến nào? Thử: "đi từ Trần Duy Hưng đến Hoàng Quốc Việt".</div>
+          </div>
+        </div>
+
+        <div class="chat-suggest">
+          <button class="suggest">Trần Duy Hưng → Cầu Giấy</button>
+          <button class="suggest">Đường Láng → Xuân Thủy</button>
+          <button class="suggest">Phạm Hùng → Hoàng Quốc Việt</button>
+        </div>
+
+        <div id="loading" class="typing" style="display:none">
+          <span></span><span></span><span></span> Đang phân tích lộ trình
+        </div>
+
+        <form class="chat-input" onsubmit="event.preventDefault(); send();">
+          <input id="user-input" type="text" autocomplete="off" placeholder="Nhập điểm đi & điểm đến…" />
+          <button id="send-btn" type="submit" aria-label="Gửi">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+              <path d="M3 12l18-9-9 18-2-7-7-2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+            </svg>
+          </button>
+        </form>
+      </section>
+
+      <section class="panel panel-stats">
+        <div class="panel-head">
+          <h2>THỐNG KÊ <span class="muted">/ stats</span></h2>
+          <button class="link-btn" onclick="loadStats()">Làm mới</button>
+        </div>
+        <div id="stats-body" class="stats-body">
+          <div class="muted small">Đang tải…</div>
+        </div>
+      </section>
+
+    </aside>
+  </main>
+
+  <footer class="footer">
+    <span>v2.1 · Built with Flask · Groq · NetworkX</span>
+    <span class="muted">9 nodes · 12 edges · 72 routes</span>
+  </footer>
+  <!-- ============== VIDEO MODAL ============== -->
+  <div id="video-modal" class="video-modal" onclick="if(event.target===this)closeVideoModal()">
+    <div class="video-modal-inner">
+      <div class="video-modal-header">
+        <div class="video-modal-title">
+          <span class="vm-node" id="vm-node-code">A</span>
+          CAMERA
+          <span class="vm-sub" id="vm-node-name">Trần Duy Hưng</span>
+        </div>
+        <button class="video-modal-close" onclick="closeVideoModal()" aria-label="Đóng">✕</button>
+      </div>
+      <div class="video-modal-body">
+        <video id="vm-video" controls autoplay muted loop>
+          <source id="vm-source" src="" type="video/mp4">
+        </video>
+      </div>
+      <div class="video-modal-footer">
+        <div class="vm-status"><span class="vm-dot"></span> Camera trực tiếp</div>
+        <span id="vm-file">—</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=3"></script>
+</body>
+</html>

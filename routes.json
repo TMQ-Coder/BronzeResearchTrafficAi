@@ -1,0 +1,1417 @@
+{
+  "region": "Cầu Giấy, Hà Nội",
+  "alpha_cam": 0.6,
+  "beta_gps": 0.4,
+  "nodes": [
+    {
+      "code": "A",
+      "name": "Trần Duy Hưng",
+      "cam": 10.3,
+      "gps": 10.0
+    },
+    {
+      "code": "B",
+      "name": "Nguyễn Chí Thanh",
+      "cam": 19.71,
+      "gps": 45.0
+    },
+    {
+      "code": "C",
+      "name": "Đường Láng",
+      "cam": 12.48,
+      "gps": 8.0
+    },
+    {
+      "code": "D",
+      "name": "Lê Văn Lương",
+      "cam": 20.73,
+      "gps": 30.0
+    },
+    {
+      "code": "E",
+      "name": "Khuất Duy Tiến",
+      "cam": 24.9,
+      "gps": 55.0
+    },
+    {
+      "code": "F",
+      "name": "Phạm Hùng",
+      "cam": 7.85,
+      "gps": 15.0
+    },
+    {
+      "code": "G",
+      "name": "Cầu Giấy",
+      "cam": 9.55,
+      "gps": 5.0
+    },
+    {
+      "code": "H",
+      "name": "Xuân Thủy",
+      "cam": 15.31,
+      "gps": 20.0
+    },
+    {
+      "code": "I",
+      "name": "Hoàng Quốc Việt",
+      "cam": 9.95,
+      "gps": 40.0
+    }
+  ],
+  "edges": [
+    {
+      "u": "A",
+      "v": "B",
+      "weight": 20.0
+    },
+    {
+      "u": "A",
+      "v": "E",
+      "weight": 23.56
+    },
+    {
+      "u": "A",
+      "v": "F",
+      "weight": 10.45
+    },
+    {
+      "u": "B",
+      "v": "C",
+      "weight": 20.26
+    },
+    {
+      "u": "B",
+      "v": "G",
+      "weight": 18.78
+    },
+    {
+      "u": "E",
+      "v": "D",
+      "weight": 30.69
+    },
+    {
+      "u": "E",
+      "v": "F",
+      "weight": 23.82
+    },
+    {
+      "u": "F",
+      "v": "H",
+      "weight": 13.95
+    },
+    {
+      "u": "C",
+      "v": "D",
+      "weight": 17.56
+    },
+    {
+      "u": "G",
+      "v": "H",
+      "weight": 12.46
+    },
+    {
+      "u": "G",
+      "v": "I",
+      "weight": 14.85
+    },
+    {
+      "u": "H",
+      "v": "I",
+      "weight": 19.58
+    }
+  ],
+  "routes": {
+    "A->B": {
+      "from_code": "A",
+      "to_code": "B",
+      "from_name": "Trần Duy Hưng",
+      "to_name": "Nguyễn Chí Thanh",
+      "path_codes": [
+        "A",
+        "B"
+      ],
+      "path_names": [
+        "Trần Duy Hưng",
+        "Nguyễn Chí Thanh"
+      ],
+      "cost": 20.0,
+      "status": "Thông thoáng"
+    },
+    "A->C": {
+      "from_code": "A",
+      "to_code": "C",
+      "from_name": "Trần Duy Hưng",
+      "to_name": "Đường Láng",
+      "path_codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "path_names": [
+        "Trần Duy Hưng",
+        "Nguyễn Chí Thanh",
+        "Đường Láng"
+      ],
+      "cost": 40.26,
+      "status": "Vừa phải"
+    },
+    "A->D": {
+      "from_code": "A",
+      "to_code": "D",
+      "from_name": "Trần Duy Hưng",
+      "to_name": "Lê Văn Lương",
+      "path_codes": [
+        "A",
+        "E",
+        "D"
+      ],
+      "path_names": [
+        "Trần Duy Hưng",
+        "Khuất Duy Tiến",
+        "Lê Văn Lương"
+      ],
+      "cost": 54.25,
+      "status": "Đông"
+    },
+    "A->E": {
+      "from_code": "A",
+      "to_code": "E",
+      "from_name": "Trần Duy Hưng",
+      "to_name": "Khuất Duy Tiến",
+      "path_codes": [
+        "A",
+        "E"
+      ],
+      "path_names": [
+        "Trần Duy Hưng",
+        "Khuất Duy Tiến"
+      ],
+      "cost": 23.56,
+      "status": "Thông thoáng"
+    },
+    "A->F": {
+      "from_code": "A",
+      "to_code": "F",
+      "from_name": "Trần Duy Hưng",
+      "to_name": "Phạm Hùng",
+      "path_codes": [
+        "A",
+        "F"
+      ],
+      "path_names": [
+        "Trần Duy Hưng",
+        "Phạm Hùng"
+      ],
+      "cost": 10.45,
+      "status": "Thông thoáng"
+    },
+    "A->G": {
+      "from_code": "A",
+      "to_code": "G",
+      "from_name": "Trần Duy Hưng",
+      "to_name": "Cầu Giấy",
+      "path_codes": [
+        "A",
+        "F",
+        "H",
+        "G"
+      ],
+      "path_names": [
+        "Trần Duy Hưng",
+        "Phạm Hùng",
+        "Xuân Thủy",
+        "Cầu Giấy"
+      ],
+      "cost": 36.86,
+      "status": "Vừa phải"
+    },
+    "A->H": {
+      "from_code": "A",
+      "to_code": "H",
+      "from_name": "Trần Duy Hưng",
+      "to_name": "Xuân Thủy",
+      "path_codes": [
+        "A",
+        "F",
+        "H"
+      ],
+      "path_names": [
+        "Trần Duy Hưng",
+        "Phạm Hùng",
+        "Xuân Thủy"
+      ],
+      "cost": 24.4,
+      "status": "Thông thoáng"
+    },
+    "A->I": {
+      "from_code": "A",
+      "to_code": "I",
+      "from_name": "Trần Duy Hưng",
+      "to_name": "Hoàng Quốc Việt",
+      "path_codes": [
+        "A",
+        "F",
+        "H",
+        "I"
+      ],
+      "path_names": [
+        "Trần Duy Hưng",
+        "Phạm Hùng",
+        "Xuân Thủy",
+        "Hoàng Quốc Việt"
+      ],
+      "cost": 43.98,
+      "status": "Vừa phải"
+    },
+    "B->A": {
+      "from_code": "B",
+      "to_code": "A",
+      "from_name": "Nguyễn Chí Thanh",
+      "to_name": "Trần Duy Hưng",
+      "path_codes": [
+        "B",
+        "A"
+      ],
+      "path_names": [
+        "Nguyễn Chí Thanh",
+        "Trần Duy Hưng"
+      ],
+      "cost": 20.0,
+      "status": "Thông thoáng"
+    },
+    "B->C": {
+      "from_code": "B",
+      "to_code": "C",
+      "from_name": "Nguyễn Chí Thanh",
+      "to_name": "Đường Láng",
+      "path_codes": [
+        "B",
+        "C"
+      ],
+      "path_names": [
+        "Nguyễn Chí Thanh",
+        "Đường Láng"
+      ],
+      "cost": 20.26,
+      "status": "Thông thoáng"
+    },
+    "B->D": {
+      "from_code": "B",
+      "to_code": "D",
+      "from_name": "Nguyễn Chí Thanh",
+      "to_name": "Lê Văn Lương",
+      "path_codes": [
+        "B",
+        "C",
+        "D"
+      ],
+      "path_names": [
+        "Nguyễn Chí Thanh",
+        "Đường Láng",
+        "Lê Văn Lương"
+      ],
+      "cost": 37.82,
+      "status": "Vừa phải"
+    },
+    "B->E": {
+      "from_code": "B",
+      "to_code": "E",
+      "from_name": "Nguyễn Chí Thanh",
+      "to_name": "Khuất Duy Tiến",
+      "path_codes": [
+        "B",
+        "A",
+        "E"
+      ],
+      "path_names": [
+        "Nguyễn Chí Thanh",
+        "Trần Duy Hưng",
+        "Khuất Duy Tiến"
+      ],
+      "cost": 43.56,
+      "status": "Vừa phải"
+    },
+    "B->F": {
+      "from_code": "B",
+      "to_code": "F",
+      "from_name": "Nguyễn Chí Thanh",
+      "to_name": "Phạm Hùng",
+      "path_codes": [
+        "B",
+        "A",
+        "F"
+      ],
+      "path_names": [
+        "Nguyễn Chí Thanh",
+        "Trần Duy Hưng",
+        "Phạm Hùng"
+      ],
+      "cost": 30.45,
+      "status": "Vừa phải"
+    },
+    "B->G": {
+      "from_code": "B",
+      "to_code": "G",
+      "from_name": "Nguyễn Chí Thanh",
+      "to_name": "Cầu Giấy",
+      "path_codes": [
+        "B",
+        "G"
+      ],
+      "path_names": [
+        "Nguyễn Chí Thanh",
+        "Cầu Giấy"
+      ],
+      "cost": 18.78,
+      "status": "Thông thoáng"
+    },
+    "B->H": {
+      "from_code": "B",
+      "to_code": "H",
+      "from_name": "Nguyễn Chí Thanh",
+      "to_name": "Xuân Thủy",
+      "path_codes": [
+        "B",
+        "G",
+        "H"
+      ],
+      "path_names": [
+        "Nguyễn Chí Thanh",
+        "Cầu Giấy",
+        "Xuân Thủy"
+      ],
+      "cost": 31.24,
+      "status": "Vừa phải"
+    },
+    "B->I": {
+      "from_code": "B",
+      "to_code": "I",
+      "from_name": "Nguyễn Chí Thanh",
+      "to_name": "Hoàng Quốc Việt",
+      "path_codes": [
+        "B",
+        "G",
+        "I"
+      ],
+      "path_names": [
+        "Nguyễn Chí Thanh",
+        "Cầu Giấy",
+        "Hoàng Quốc Việt"
+      ],
+      "cost": 33.63,
+      "status": "Vừa phải"
+    },
+    "C->A": {
+      "from_code": "C",
+      "to_code": "A",
+      "from_name": "Đường Láng",
+      "to_name": "Trần Duy Hưng",
+      "path_codes": [
+        "C",
+        "B",
+        "A"
+      ],
+      "path_names": [
+        "Đường Láng",
+        "Nguyễn Chí Thanh",
+        "Trần Duy Hưng"
+      ],
+      "cost": 40.26,
+      "status": "Vừa phải"
+    },
+    "C->B": {
+      "from_code": "C",
+      "to_code": "B",
+      "from_name": "Đường Láng",
+      "to_name": "Nguyễn Chí Thanh",
+      "path_codes": [
+        "C",
+        "B"
+      ],
+      "path_names": [
+        "Đường Láng",
+        "Nguyễn Chí Thanh"
+      ],
+      "cost": 20.26,
+      "status": "Thông thoáng"
+    },
+    "C->D": {
+      "from_code": "C",
+      "to_code": "D",
+      "from_name": "Đường Láng",
+      "to_name": "Lê Văn Lương",
+      "path_codes": [
+        "C",
+        "D"
+      ],
+      "path_names": [
+        "Đường Láng",
+        "Lê Văn Lương"
+      ],
+      "cost": 17.56,
+      "status": "Thông thoáng"
+    },
+    "C->E": {
+      "from_code": "C",
+      "to_code": "E",
+      "from_name": "Đường Láng",
+      "to_name": "Khuất Duy Tiến",
+      "path_codes": [
+        "C",
+        "D",
+        "E"
+      ],
+      "path_names": [
+        "Đường Láng",
+        "Lê Văn Lương",
+        "Khuất Duy Tiến"
+      ],
+      "cost": 48.25,
+      "status": "Đông"
+    },
+    "C->F": {
+      "from_code": "C",
+      "to_code": "F",
+      "from_name": "Đường Láng",
+      "to_name": "Phạm Hùng",
+      "path_codes": [
+        "C",
+        "B",
+        "A",
+        "F"
+      ],
+      "path_names": [
+        "Đường Láng",
+        "Nguyễn Chí Thanh",
+        "Trần Duy Hưng",
+        "Phạm Hùng"
+      ],
+      "cost": 50.71,
+      "status": "Đông"
+    },
+    "C->G": {
+      "from_code": "C",
+      "to_code": "G",
+      "from_name": "Đường Láng",
+      "to_name": "Cầu Giấy",
+      "path_codes": [
+        "C",
+        "B",
+        "G"
+      ],
+      "path_names": [
+        "Đường Láng",
+        "Nguyễn Chí Thanh",
+        "Cầu Giấy"
+      ],
+      "cost": 39.04,
+      "status": "Vừa phải"
+    },
+    "C->H": {
+      "from_code": "C",
+      "to_code": "H",
+      "from_name": "Đường Láng",
+      "to_name": "Xuân Thủy",
+      "path_codes": [
+        "C",
+        "B",
+        "G",
+        "H"
+      ],
+      "path_names": [
+        "Đường Láng",
+        "Nguyễn Chí Thanh",
+        "Cầu Giấy",
+        "Xuân Thủy"
+      ],
+      "cost": 51.5,
+      "status": "Đông"
+    },
+    "C->I": {
+      "from_code": "C",
+      "to_code": "I",
+      "from_name": "Đường Láng",
+      "to_name": "Hoàng Quốc Việt",
+      "path_codes": [
+        "C",
+        "B",
+        "G",
+        "I"
+      ],
+      "path_names": [
+        "Đường Láng",
+        "Nguyễn Chí Thanh",
+        "Cầu Giấy",
+        "Hoàng Quốc Việt"
+      ],
+      "cost": 53.89,
+      "status": "Đông"
+    },
+    "D->A": {
+      "from_code": "D",
+      "to_code": "A",
+      "from_name": "Lê Văn Lương",
+      "to_name": "Trần Duy Hưng",
+      "path_codes": [
+        "D",
+        "E",
+        "A"
+      ],
+      "path_names": [
+        "Lê Văn Lương",
+        "Khuất Duy Tiến",
+        "Trần Duy Hưng"
+      ],
+      "cost": 54.25,
+      "status": "Đông"
+    },
+    "D->B": {
+      "from_code": "D",
+      "to_code": "B",
+      "from_name": "Lê Văn Lương",
+      "to_name": "Nguyễn Chí Thanh",
+      "path_codes": [
+        "D",
+        "C",
+        "B"
+      ],
+      "path_names": [
+        "Lê Văn Lương",
+        "Đường Láng",
+        "Nguyễn Chí Thanh"
+      ],
+      "cost": 37.82,
+      "status": "Vừa phải"
+    },
+    "D->C": {
+      "from_code": "D",
+      "to_code": "C",
+      "from_name": "Lê Văn Lương",
+      "to_name": "Đường Láng",
+      "path_codes": [
+        "D",
+        "C"
+      ],
+      "path_names": [
+        "Lê Văn Lương",
+        "Đường Láng"
+      ],
+      "cost": 17.56,
+      "status": "Thông thoáng"
+    },
+    "D->E": {
+      "from_code": "D",
+      "to_code": "E",
+      "from_name": "Lê Văn Lương",
+      "to_name": "Khuất Duy Tiến",
+      "path_codes": [
+        "D",
+        "E"
+      ],
+      "path_names": [
+        "Lê Văn Lương",
+        "Khuất Duy Tiến"
+      ],
+      "cost": 30.69,
+      "status": "Vừa phải"
+    },
+    "D->F": {
+      "from_code": "D",
+      "to_code": "F",
+      "from_name": "Lê Văn Lương",
+      "to_name": "Phạm Hùng",
+      "path_codes": [
+        "D",
+        "E",
+        "F"
+      ],
+      "path_names": [
+        "Lê Văn Lương",
+        "Khuất Duy Tiến",
+        "Phạm Hùng"
+      ],
+      "cost": 54.51,
+      "status": "Đông"
+    },
+    "D->G": {
+      "from_code": "D",
+      "to_code": "G",
+      "from_name": "Lê Văn Lương",
+      "to_name": "Cầu Giấy",
+      "path_codes": [
+        "D",
+        "C",
+        "B",
+        "G"
+      ],
+      "path_names": [
+        "Lê Văn Lương",
+        "Đường Láng",
+        "Nguyễn Chí Thanh",
+        "Cầu Giấy"
+      ],
+      "cost": 56.6,
+      "status": "Đông"
+    },
+    "D->H": {
+      "from_code": "D",
+      "to_code": "H",
+      "from_name": "Lê Văn Lương",
+      "to_name": "Xuân Thủy",
+      "path_codes": [
+        "D",
+        "E",
+        "F",
+        "H"
+      ],
+      "path_names": [
+        "Lê Văn Lương",
+        "Khuất Duy Tiến",
+        "Phạm Hùng",
+        "Xuân Thủy"
+      ],
+      "cost": 68.46,
+      "status": "Tắc nặng"
+    },
+    "D->I": {
+      "from_code": "D",
+      "to_code": "I",
+      "from_name": "Lê Văn Lương",
+      "to_name": "Hoàng Quốc Việt",
+      "path_codes": [
+        "D",
+        "C",
+        "B",
+        "G",
+        "I"
+      ],
+      "path_names": [
+        "Lê Văn Lương",
+        "Đường Láng",
+        "Nguyễn Chí Thanh",
+        "Cầu Giấy",
+        "Hoàng Quốc Việt"
+      ],
+      "cost": 71.45,
+      "status": "Tắc nặng"
+    },
+    "E->A": {
+      "from_code": "E",
+      "to_code": "A",
+      "from_name": "Khuất Duy Tiến",
+      "to_name": "Trần Duy Hưng",
+      "path_codes": [
+        "E",
+        "A"
+      ],
+      "path_names": [
+        "Khuất Duy Tiến",
+        "Trần Duy Hưng"
+      ],
+      "cost": 23.56,
+      "status": "Thông thoáng"
+    },
+    "E->B": {
+      "from_code": "E",
+      "to_code": "B",
+      "from_name": "Khuất Duy Tiến",
+      "to_name": "Nguyễn Chí Thanh",
+      "path_codes": [
+        "E",
+        "A",
+        "B"
+      ],
+      "path_names": [
+        "Khuất Duy Tiến",
+        "Trần Duy Hưng",
+        "Nguyễn Chí Thanh"
+      ],
+      "cost": 43.56,
+      "status": "Vừa phải"
+    },
+    "E->C": {
+      "from_code": "E",
+      "to_code": "C",
+      "from_name": "Khuất Duy Tiến",
+      "to_name": "Đường Láng",
+      "path_codes": [
+        "E",
+        "D",
+        "C"
+      ],
+      "path_names": [
+        "Khuất Duy Tiến",
+        "Lê Văn Lương",
+        "Đường Láng"
+      ],
+      "cost": 48.25,
+      "status": "Đông"
+    },
+    "E->D": {
+      "from_code": "E",
+      "to_code": "D",
+      "from_name": "Khuất Duy Tiến",
+      "to_name": "Lê Văn Lương",
+      "path_codes": [
+        "E",
+        "D"
+      ],
+      "path_names": [
+        "Khuất Duy Tiến",
+        "Lê Văn Lương"
+      ],
+      "cost": 30.69,
+      "status": "Vừa phải"
+    },
+    "E->F": {
+      "from_code": "E",
+      "to_code": "F",
+      "from_name": "Khuất Duy Tiến",
+      "to_name": "Phạm Hùng",
+      "path_codes": [
+        "E",
+        "F"
+      ],
+      "path_names": [
+        "Khuất Duy Tiến",
+        "Phạm Hùng"
+      ],
+      "cost": 23.82,
+      "status": "Thông thoáng"
+    },
+    "E->G": {
+      "from_code": "E",
+      "to_code": "G",
+      "from_name": "Khuất Duy Tiến",
+      "to_name": "Cầu Giấy",
+      "path_codes": [
+        "E",
+        "F",
+        "H",
+        "G"
+      ],
+      "path_names": [
+        "Khuất Duy Tiến",
+        "Phạm Hùng",
+        "Xuân Thủy",
+        "Cầu Giấy"
+      ],
+      "cost": 50.23,
+      "status": "Đông"
+    },
+    "E->H": {
+      "from_code": "E",
+      "to_code": "H",
+      "from_name": "Khuất Duy Tiến",
+      "to_name": "Xuân Thủy",
+      "path_codes": [
+        "E",
+        "F",
+        "H"
+      ],
+      "path_names": [
+        "Khuất Duy Tiến",
+        "Phạm Hùng",
+        "Xuân Thủy"
+      ],
+      "cost": 37.77,
+      "status": "Vừa phải"
+    },
+    "E->I": {
+      "from_code": "E",
+      "to_code": "I",
+      "from_name": "Khuất Duy Tiến",
+      "to_name": "Hoàng Quốc Việt",
+      "path_codes": [
+        "E",
+        "F",
+        "H",
+        "I"
+      ],
+      "path_names": [
+        "Khuất Duy Tiến",
+        "Phạm Hùng",
+        "Xuân Thủy",
+        "Hoàng Quốc Việt"
+      ],
+      "cost": 57.35,
+      "status": "Đông"
+    },
+    "F->A": {
+      "from_code": "F",
+      "to_code": "A",
+      "from_name": "Phạm Hùng",
+      "to_name": "Trần Duy Hưng",
+      "path_codes": [
+        "F",
+        "A"
+      ],
+      "path_names": [
+        "Phạm Hùng",
+        "Trần Duy Hưng"
+      ],
+      "cost": 10.45,
+      "status": "Thông thoáng"
+    },
+    "F->B": {
+      "from_code": "F",
+      "to_code": "B",
+      "from_name": "Phạm Hùng",
+      "to_name": "Nguyễn Chí Thanh",
+      "path_codes": [
+        "F",
+        "A",
+        "B"
+      ],
+      "path_names": [
+        "Phạm Hùng",
+        "Trần Duy Hưng",
+        "Nguyễn Chí Thanh"
+      ],
+      "cost": 30.45,
+      "status": "Vừa phải"
+    },
+    "F->C": {
+      "from_code": "F",
+      "to_code": "C",
+      "from_name": "Phạm Hùng",
+      "to_name": "Đường Láng",
+      "path_codes": [
+        "F",
+        "A",
+        "B",
+        "C"
+      ],
+      "path_names": [
+        "Phạm Hùng",
+        "Trần Duy Hưng",
+        "Nguyễn Chí Thanh",
+        "Đường Láng"
+      ],
+      "cost": 50.71,
+      "status": "Đông"
+    },
+    "F->D": {
+      "from_code": "F",
+      "to_code": "D",
+      "from_name": "Phạm Hùng",
+      "to_name": "Lê Văn Lương",
+      "path_codes": [
+        "F",
+        "E",
+        "D"
+      ],
+      "path_names": [
+        "Phạm Hùng",
+        "Khuất Duy Tiến",
+        "Lê Văn Lương"
+      ],
+      "cost": 54.51,
+      "status": "Đông"
+    },
+    "F->E": {
+      "from_code": "F",
+      "to_code": "E",
+      "from_name": "Phạm Hùng",
+      "to_name": "Khuất Duy Tiến",
+      "path_codes": [
+        "F",
+        "E"
+      ],
+      "path_names": [
+        "Phạm Hùng",
+        "Khuất Duy Tiến"
+      ],
+      "cost": 23.82,
+      "status": "Thông thoáng"
+    },
+    "F->G": {
+      "from_code": "F",
+      "to_code": "G",
+      "from_name": "Phạm Hùng",
+      "to_name": "Cầu Giấy",
+      "path_codes": [
+        "F",
+        "H",
+        "G"
+      ],
+      "path_names": [
+        "Phạm Hùng",
+        "Xuân Thủy",
+        "Cầu Giấy"
+      ],
+      "cost": 26.41,
+      "status": "Vừa phải"
+    },
+    "F->H": {
+      "from_code": "F",
+      "to_code": "H",
+      "from_name": "Phạm Hùng",
+      "to_name": "Xuân Thủy",
+      "path_codes": [
+        "F",
+        "H"
+      ],
+      "path_names": [
+        "Phạm Hùng",
+        "Xuân Thủy"
+      ],
+      "cost": 13.95,
+      "status": "Thông thoáng"
+    },
+    "F->I": {
+      "from_code": "F",
+      "to_code": "I",
+      "from_name": "Phạm Hùng",
+      "to_name": "Hoàng Quốc Việt",
+      "path_codes": [
+        "F",
+        "H",
+        "I"
+      ],
+      "path_names": [
+        "Phạm Hùng",
+        "Xuân Thủy",
+        "Hoàng Quốc Việt"
+      ],
+      "cost": 33.53,
+      "status": "Vừa phải"
+    },
+    "G->A": {
+      "from_code": "G",
+      "to_code": "A",
+      "from_name": "Cầu Giấy",
+      "to_name": "Trần Duy Hưng",
+      "path_codes": [
+        "G",
+        "H",
+        "F",
+        "A"
+      ],
+      "path_names": [
+        "Cầu Giấy",
+        "Xuân Thủy",
+        "Phạm Hùng",
+        "Trần Duy Hưng"
+      ],
+      "cost": 36.86,
+      "status": "Vừa phải"
+    },
+    "G->B": {
+      "from_code": "G",
+      "to_code": "B",
+      "from_name": "Cầu Giấy",
+      "to_name": "Nguyễn Chí Thanh",
+      "path_codes": [
+        "G",
+        "B"
+      ],
+      "path_names": [
+        "Cầu Giấy",
+        "Nguyễn Chí Thanh"
+      ],
+      "cost": 18.78,
+      "status": "Thông thoáng"
+    },
+    "G->C": {
+      "from_code": "G",
+      "to_code": "C",
+      "from_name": "Cầu Giấy",
+      "to_name": "Đường Láng",
+      "path_codes": [
+        "G",
+        "B",
+        "C"
+      ],
+      "path_names": [
+        "Cầu Giấy",
+        "Nguyễn Chí Thanh",
+        "Đường Láng"
+      ],
+      "cost": 39.04,
+      "status": "Vừa phải"
+    },
+    "G->D": {
+      "from_code": "G",
+      "to_code": "D",
+      "from_name": "Cầu Giấy",
+      "to_name": "Lê Văn Lương",
+      "path_codes": [
+        "G",
+        "B",
+        "C",
+        "D"
+      ],
+      "path_names": [
+        "Cầu Giấy",
+        "Nguyễn Chí Thanh",
+        "Đường Láng",
+        "Lê Văn Lương"
+      ],
+      "cost": 56.6,
+      "status": "Đông"
+    },
+    "G->E": {
+      "from_code": "G",
+      "to_code": "E",
+      "from_name": "Cầu Giấy",
+      "to_name": "Khuất Duy Tiến",
+      "path_codes": [
+        "G",
+        "H",
+        "F",
+        "E"
+      ],
+      "path_names": [
+        "Cầu Giấy",
+        "Xuân Thủy",
+        "Phạm Hùng",
+        "Khuất Duy Tiến"
+      ],
+      "cost": 50.23,
+      "status": "Đông"
+    },
+    "G->F": {
+      "from_code": "G",
+      "to_code": "F",
+      "from_name": "Cầu Giấy",
+      "to_name": "Phạm Hùng",
+      "path_codes": [
+        "G",
+        "H",
+        "F"
+      ],
+      "path_names": [
+        "Cầu Giấy",
+        "Xuân Thủy",
+        "Phạm Hùng"
+      ],
+      "cost": 26.41,
+      "status": "Vừa phải"
+    },
+    "G->H": {
+      "from_code": "G",
+      "to_code": "H",
+      "from_name": "Cầu Giấy",
+      "to_name": "Xuân Thủy",
+      "path_codes": [
+        "G",
+        "H"
+      ],
+      "path_names": [
+        "Cầu Giấy",
+        "Xuân Thủy"
+      ],
+      "cost": 12.46,
+      "status": "Thông thoáng"
+    },
+    "G->I": {
+      "from_code": "G",
+      "to_code": "I",
+      "from_name": "Cầu Giấy",
+      "to_name": "Hoàng Quốc Việt",
+      "path_codes": [
+        "G",
+        "I"
+      ],
+      "path_names": [
+        "Cầu Giấy",
+        "Hoàng Quốc Việt"
+      ],
+      "cost": 14.85,
+      "status": "Thông thoáng"
+    },
+    "H->A": {
+      "from_code": "H",
+      "to_code": "A",
+      "from_name": "Xuân Thủy",
+      "to_name": "Trần Duy Hưng",
+      "path_codes": [
+        "H",
+        "F",
+        "A"
+      ],
+      "path_names": [
+        "Xuân Thủy",
+        "Phạm Hùng",
+        "Trần Duy Hưng"
+      ],
+      "cost": 24.4,
+      "status": "Thông thoáng"
+    },
+    "H->B": {
+      "from_code": "H",
+      "to_code": "B",
+      "from_name": "Xuân Thủy",
+      "to_name": "Nguyễn Chí Thanh",
+      "path_codes": [
+        "H",
+        "G",
+        "B"
+      ],
+      "path_names": [
+        "Xuân Thủy",
+        "Cầu Giấy",
+        "Nguyễn Chí Thanh"
+      ],
+      "cost": 31.24,
+      "status": "Vừa phải"
+    },
+    "H->C": {
+      "from_code": "H",
+      "to_code": "C",
+      "from_name": "Xuân Thủy",
+      "to_name": "Đường Láng",
+      "path_codes": [
+        "H",
+        "G",
+        "B",
+        "C"
+      ],
+      "path_names": [
+        "Xuân Thủy",
+        "Cầu Giấy",
+        "Nguyễn Chí Thanh",
+        "Đường Láng"
+      ],
+      "cost": 51.5,
+      "status": "Đông"
+    },
+    "H->D": {
+      "from_code": "H",
+      "to_code": "D",
+      "from_name": "Xuân Thủy",
+      "to_name": "Lê Văn Lương",
+      "path_codes": [
+        "H",
+        "F",
+        "E",
+        "D"
+      ],
+      "path_names": [
+        "Xuân Thủy",
+        "Phạm Hùng",
+        "Khuất Duy Tiến",
+        "Lê Văn Lương"
+      ],
+      "cost": 68.46,
+      "status": "Tắc nặng"
+    },
+    "H->E": {
+      "from_code": "H",
+      "to_code": "E",
+      "from_name": "Xuân Thủy",
+      "to_name": "Khuất Duy Tiến",
+      "path_codes": [
+        "H",
+        "F",
+        "E"
+      ],
+      "path_names": [
+        "Xuân Thủy",
+        "Phạm Hùng",
+        "Khuất Duy Tiến"
+      ],
+      "cost": 37.77,
+      "status": "Vừa phải"
+    },
+    "H->F": {
+      "from_code": "H",
+      "to_code": "F",
+      "from_name": "Xuân Thủy",
+      "to_name": "Phạm Hùng",
+      "path_codes": [
+        "H",
+        "F"
+      ],
+      "path_names": [
+        "Xuân Thủy",
+        "Phạm Hùng"
+      ],
+      "cost": 13.95,
+      "status": "Thông thoáng"
+    },
+    "H->G": {
+      "from_code": "H",
+      "to_code": "G",
+      "from_name": "Xuân Thủy",
+      "to_name": "Cầu Giấy",
+      "path_codes": [
+        "H",
+        "G"
+      ],
+      "path_names": [
+        "Xuân Thủy",
+        "Cầu Giấy"
+      ],
+      "cost": 12.46,
+      "status": "Thông thoáng"
+    },
+    "H->I": {
+      "from_code": "H",
+      "to_code": "I",
+      "from_name": "Xuân Thủy",
+      "to_name": "Hoàng Quốc Việt",
+      "path_codes": [
+        "H",
+        "I"
+      ],
+      "path_names": [
+        "Xuân Thủy",
+        "Hoàng Quốc Việt"
+      ],
+      "cost": 19.58,
+      "status": "Thông thoáng"
+    },
+    "I->A": {
+      "from_code": "I",
+      "to_code": "A",
+      "from_name": "Hoàng Quốc Việt",
+      "to_name": "Trần Duy Hưng",
+      "path_codes": [
+        "I",
+        "H",
+        "F",
+        "A"
+      ],
+      "path_names": [
+        "Hoàng Quốc Việt",
+        "Xuân Thủy",
+        "Phạm Hùng",
+        "Trần Duy Hưng"
+      ],
+      "cost": 43.98,
+      "status": "Vừa phải"
+    },
+    "I->B": {
+      "from_code": "I",
+      "to_code": "B",
+      "from_name": "Hoàng Quốc Việt",
+      "to_name": "Nguyễn Chí Thanh",
+      "path_codes": [
+        "I",
+        "G",
+        "B"
+      ],
+      "path_names": [
+        "Hoàng Quốc Việt",
+        "Cầu Giấy",
+        "Nguyễn Chí Thanh"
+      ],
+      "cost": 33.63,
+      "status": "Vừa phải"
+    },
+    "I->C": {
+      "from_code": "I",
+      "to_code": "C",
+      "from_name": "Hoàng Quốc Việt",
+      "to_name": "Đường Láng",
+      "path_codes": [
+        "I",
+        "G",
+        "B",
+        "C"
+      ],
+      "path_names": [
+        "Hoàng Quốc Việt",
+        "Cầu Giấy",
+        "Nguyễn Chí Thanh",
+        "Đường Láng"
+      ],
+      "cost": 53.89,
+      "status": "Đông"
+    },
+    "I->D": {
+      "from_code": "I",
+      "to_code": "D",
+      "from_name": "Hoàng Quốc Việt",
+      "to_name": "Lê Văn Lương",
+      "path_codes": [
+        "I",
+        "G",
+        "B",
+        "C",
+        "D"
+      ],
+      "path_names": [
+        "Hoàng Quốc Việt",
+        "Cầu Giấy",
+        "Nguyễn Chí Thanh",
+        "Đường Láng",
+        "Lê Văn Lương"
+      ],
+      "cost": 71.45,
+      "status": "Tắc nặng"
+    },
+    "I->E": {
+      "from_code": "I",
+      "to_code": "E",
+      "from_name": "Hoàng Quốc Việt",
+      "to_name": "Khuất Duy Tiến",
+      "path_codes": [
+        "I",
+        "H",
+        "F",
+        "E"
+      ],
+      "path_names": [
+        "Hoàng Quốc Việt",
+        "Xuân Thủy",
+        "Phạm Hùng",
+        "Khuất Duy Tiến"
+      ],
+      "cost": 57.35,
+      "status": "Đông"
+    },
+    "I->F": {
+      "from_code": "I",
+      "to_code": "F",
+      "from_name": "Hoàng Quốc Việt",
+      "to_name": "Phạm Hùng",
+      "path_codes": [
+        "I",
+        "H",
+        "F"
+      ],
+      "path_names": [
+        "Hoàng Quốc Việt",
+        "Xuân Thủy",
+        "Phạm Hùng"
+      ],
+      "cost": 33.53,
+      "status": "Vừa phải"
+    },
+    "I->G": {
+      "from_code": "I",
+      "to_code": "G",
+      "from_name": "Hoàng Quốc Việt",
+      "to_name": "Cầu Giấy",
+      "path_codes": [
+        "I",
+        "G"
+      ],
+      "path_names": [
+        "Hoàng Quốc Việt",
+        "Cầu Giấy"
+      ],
+      "cost": 14.85,
+      "status": "Thông thoáng"
+    },
+    "I->H": {
+      "from_code": "I",
+      "to_code": "H",
+      "from_name": "Hoàng Quốc Việt",
+      "to_name": "Xuân Thủy",
+      "path_codes": [
+        "I",
+        "H"
+      ],
+      "path_names": [
+        "Hoàng Quốc Việt",
+        "Xuân Thủy"
+      ],
+      "cost": 19.58,
+      "status": "Thông thoáng"
+    }
+  }
+}

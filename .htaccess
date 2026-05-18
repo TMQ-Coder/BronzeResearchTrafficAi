@@ -1,0 +1,18 @@
+RewriteEngine On
+
+# Protect sensitive files
+<Files "traffic_data.db">
+    Require all denied
+</Files>
+<Files "apikey">
+    Require all denied
+</Files>
+
+# API endpoint rewrites
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^health$ health.php [L]
+RewriteRule ^chat$ chat.php [L]
+RewriteRule ^stats$ stats.php [L]
+RewriteRule ^history$ history.php [L]
+RewriteRule ^routes$ routes.json [L]
